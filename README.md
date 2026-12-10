@@ -27,7 +27,7 @@ git pull
 ```
 
 
-
+c
 ---
 
 
@@ -80,13 +80,13 @@ Sélectionne les fichiers que tu souhaites envoyer, après les avoir modifié su
 
 \## 4. Sauvegarder les fichiers modifiés 
 
-Enregistre tes modifications et surtout fait un message court et clair décrivant ce que tu as modifié/ajouté.
+Enregistre tes modifications et surtout fait un message court et clair décrivant ce que tu as modifié/ajouté, avec obligatoirement ton prénom pour savoir qui a modifié/ajouté un fichier.
 
 
 
 ```bash
 
-git commit -m "Description courte de la modification/ajout"
+git commit -m "Description courte de la modification/ajout - Prénom"
 
 ```
 
