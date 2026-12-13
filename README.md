@@ -81,3 +81,5 @@ git push origin main        # 4. J'envoie sur GitHub
 ---
 
 **À retenir :** toujours faire un `git pull` avant de commencer à coder et un `git push` après avoir terminé pour garder le dépôt commun à jour.
+
+yeah
